@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistem Audit K3 - Kelompok 4</title>
+    <link rel="icon" type="image/png" href="https://betracomtraining.com/wp-content/uploads/2022/08/LOGO-K3-TRANSPARANT-2048x1965.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.5/dist/dotlottie-wc.js" type="module"></script>
@@ -77,7 +78,7 @@
         .navbar-brand {
             font-weight: 700;
             color: #2e7d32;
-            font-size: 1.5rem;
+            font-size: 1.8rem;
             display: flex;
             align-items: center;
             gap: 10px;
@@ -104,60 +105,136 @@
             display: flex;
             align-items: center;
             position: relative;
-            padding: 100px 0 50px;
+            padding: 120px 0 80px;
         }
 
         .hero-content {
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 4rem;
+        }
+
+        .hero-text {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-animation {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
         .hero-title {
-            font-size: 3.5rem;
+            font-size: 4rem;
             font-weight: 800;
             color: #2e7d32;
-            margin-bottom: 1.5rem;
-            line-height: 1.2;
+            margin-bottom: 2rem;
+            line-height: 1.1;
         }
 
         .hero-subtitle {
-            font-size: 1.3rem;
+            font-size: 1.5rem;
             color: #4a5568;
-            margin-bottom: 2.5rem;
+            margin-bottom: 3rem;
             line-height: 1.6;
         }
 
         .hero-badge {
             background: var(--primary-gradient);
             color: #2e7d32;
-            padding: 8px 20px;
+            padding: 12px 25px;
             border-radius: 25px;
             font-weight: 600;
+            font-size: 1.1rem;
             display: inline-block;
             margin-bottom: 2rem;
             border: 2px solid rgba(168, 230, 207, 0.5);
         }
 
         /* Lottie Animation */
-        .lottie-container {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 2rem 0;
+        .lottie-animation {
+            width: 100%;
+            max-width: 600px;
+            height: 600px;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
         }
 
-        .lottie-animation {
-            width: 300px;
-            height: 300px;
-            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+        /* Buttons */
+        .btn-primary-custom {
+            background: var(--primary-gradient);
+            color: #2e7d32;
+            border: 2px solid #a8e6cf;
+            padding: 15px 35px;
+            border-radius: 15px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-right: 15px;
+            margin-bottom: 10px;
+        }
+
+        .btn-primary-custom:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(168, 230, 207, 0.4);
+            color: #2e7d32;
+        }
+
+        .btn-secondary-custom {
+            background: rgba(255, 255, 255, 0.9);
+            color: #2e7d32;
+            border: 2px solid #a8e6cf;
+            padding: 15px 35px;
+            border-radius: 15px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn-secondary-custom:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(168, 230, 207, 0.3);
+            background: var(--pastel-green-light);
+            color: #2e7d32;
+        }
+
+        /* Sections */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #2e7d32;
+            font-weight: 800;
+            font-size: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #718096;
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto 3rem;
         }
 
         /* Feature Cards */
         .feature-card {
             background: rgba(255, 255, 255, 0.9);
             border-radius: 20px;
-            padding: 2.5rem;
+            padding: 3rem;
             text-align: center;
             border: 1px solid rgba(168, 230, 207, 0.3);
             transition: all 0.3s ease;
@@ -171,94 +248,28 @@
         }
 
         .feature-icon {
-            width: 80px;
-            height: 80px;
+            width: 90px;
+            height: 90px;
             border-radius: 20px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 1.5rem;
-            font-size: 2rem;
+            margin: 0 auto 2rem;
+            font-size: 2.2rem;
             color: white;
         }
 
         .feature-title {
             color: #2e7d32;
             font-weight: 700;
-            margin-bottom: 1rem;
-            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
         }
 
         .feature-description {
             color: #718096;
             line-height: 1.6;
-        }
-
-        /* Buttons */
-        .btn-primary-custom {
-            background: var(--primary-gradient);
-            color: #2e7d32;
-            border: 2px solid #a8e6cf;
-            padding: 12px 30px;
-            border-radius: 15px;
-            font-weight: 600;
             font-size: 1.1rem;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            margin: 0 10px;
-        }
-
-        .btn-primary-custom:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(168, 230, 207, 0.4);
-            color: #2e7d32;
-        }
-
-        .btn-secondary-custom {
-            background: rgba(255, 255, 255, 0.9);
-            color: #2e7d32;
-            border: 2px solid #a8e6cf;
-            padding: 12px 30px;
-            border-radius: 15px;
-            font-weight: 600;
-            font-size: 1.1rem;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            margin: 0 10px;
-        }
-
-        .btn-secondary-custom:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(168, 230, 207, 0.3);
-            background: var(--pastel-green-light);
-            color: #2e7d32;
-        }
-
-        /* Sections */
-        .section {
-            padding: 80px 0;
-        }
-
-        .section-title {
-            text-align: center;
-            color: #2e7d32;
-            font-weight: 800;
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: #718096;
-            font-size: 1.2rem;
-            max-width: 600px;
-            margin: 0 auto 3rem;
         }
 
         /* Stats Section */
@@ -266,18 +277,18 @@
             background: rgba(255, 255, 255, 0.5);
             backdrop-filter: blur(10px);
             border-radius: 30px;
-            padding: 4rem 2rem;
+            padding: 5rem 2rem;
             margin: 2rem auto;
             max-width: 1200px;
         }
 
         .stat-item {
             text-align: center;
-            padding: 1rem;
+            padding: 1.5rem;
         }
 
         .stat-number {
-            font-size: 3rem;
+            font-size: 3.5rem;
             font-weight: 800;
             color: #2e7d32;
             margin-bottom: 0.5rem;
@@ -286,7 +297,29 @@
         .stat-label {
             color: #718096;
             font-weight: 600;
-            font-size: 1.1rem;
+            font-size: 1.2rem;
+        }
+
+        /* About Section */
+        .about-content {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            padding: 3rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .team-card {
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(168, 230, 207, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
         }
 
         /* Footer */
@@ -294,14 +327,15 @@
             background: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(10px);
             border-top: 1px solid rgba(168, 230, 207, 0.3);
-            padding: 3rem 0 2rem;
+            padding: 4rem 0 2rem;
             margin-top: 4rem;
         }
 
         .footer-title {
             color: #2e7d32;
             font-weight: 700;
-            margin-bottom: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
         }
 
         .footer-links {
@@ -310,13 +344,14 @@
         }
 
         .footer-links li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.8rem;
         }
 
         .footer-links a {
             color: #718096;
             text-decoration: none;
             transition: color 0.3s ease;
+            font-size: 1rem;
         }
 
         .footer-links a:hover {
@@ -333,50 +368,6 @@
             animation: float 6s ease-in-out infinite;
         }
 
-        /* Responsive */
-        @media (max-width: 768px) {
-            .hero-title {
-                font-size: 2.5rem;
-            }
-            
-            .hero-subtitle {
-                font-size: 1.1rem;
-            }
-            
-            .section-title {
-                font-size: 2rem;
-            }
-            
-            .btn-primary-custom,
-            .btn-secondary-custom {
-                width: 100%;
-                margin: 5px 0;
-                justify-content: center;
-            }
-            
-            .feature-card {
-                margin-bottom: 2rem;
-            }
-            
-            .lottie-animation {
-                width: 250px;
-                height: 250px;
-            }
-            
-            body::before,
-            body::after {
-                font-size: 10px;
-                padding: 5px 10px;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .lottie-animation {
-                width: 200px;
-                height: 200px;
-            }
-        }
-
         /* Decorative Elements */
         .decoration {
             position: absolute;
@@ -387,38 +378,115 @@
         }
 
         .decoration-1 {
-            width: 300px;
-            height: 300px;
+            width: 400px;
+            height: 400px;
             top: 10%;
             left: 5%;
         }
 
         .decoration-2 {
-            width: 200px;
-            height: 200px;
+            width: 300px;
+            height: 300px;
             bottom: 20%;
             right: 10%;
             background: var(--pastel-orange);
         }
 
         .decoration-3 {
-            width: 150px;
-            height: 150px;
+            width: 200px;
+            height: 200px;
             top: 40%;
             right: 20%;
             background: var(--pastel-blue);
         }
 
-        /* Additional Lottie Sections */
-        .lottie-feature {
-            width: 150px;
-            height: 150px;
-            margin: 0 auto 1.5rem;
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+            .lottie-animation {
+                max-width: 500px;
+                height: 500px;
+            }
         }
 
-        .feature-with-lottie {
-            text-align: center;
-            padding: 2rem;
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 3rem;
+            }
+            .hero-title {
+                font-size: 3rem;
+            }
+            .hero-subtitle {
+                font-size: 1.3rem;
+            }
+            .lottie-animation {
+                max-width: 400px;
+                height: 400px;
+            }
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .lottie-animation {
+                max-width: 350px;
+                height: 350px;
+            }
+            .btn-primary-custom,
+            .btn-secondary-custom {
+                width: 100%;
+                justify-content: center;
+                margin-right: 0;
+            }
+            .feature-card {
+                padding: 2rem;
+            }
+            .stats-section {
+                padding: 3rem 1rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            .lottie-animation {
+                max-width: 300px;
+                height: 300px;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .feature-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 1.8rem;
+            }
+            .feature-title {
+                font-size: 1.3rem;
+            }
+            body::before,
+            body::after {
+                font-size: 10px;
+                padding: 5px 10px;
+            }
         }
     </style>
 </head>
@@ -461,39 +529,38 @@
         
         <div class="container">
             <div class="hero-content">
-                <span class="hero-badge">
-                    <i class="bi bi-star-fill me-2"></i>Sistem Manajemen K3 Terintegrasi
-                </span>
-                <h1 class="hero-title">
-                    Kelola Audit K3 dengan 
-                    <span style="background: linear-gradient(135deg, #2e7d32, #43a047); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Efisien</span> 
-                    dan Modern
-                </h1>
-                <p class="hero-subtitle">
-                    Sistem audit K3 digital yang membantu perusahaan dalam mengelola, memantau, 
-                    dan menganalisis proses audit Keselamatan dan Kesehatan Kerja dengan lebih efektif 
-                    dan terstruktur.
-                </p>
-
-                <!-- Lottie Animation -->
-                <div class="lottie-container">
+                <div class="hero-text">
+                    <span class="hero-badge">
+                        <i class="bi bi-star-fill me-2"></i>Sistem Manajemen K3 Terintegrasi
+                    </span>
+                    <h1 class="hero-title">
+                        Kelola Audit K3 dengan 
+                        <span style="background: linear-gradient(135deg, #2e7d32, #43a047); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Efisien</span> 
+                        dan Modern
+                    </h1>
+                    <p class="hero-subtitle">
+                        Sistem audit K3 digital yang membantu perusahaan dalam mengelola, memantau, 
+                        dan menganalisis proses audit Keselamatan dan Kesehatan Kerja dengan lebih efektif 
+                        dan terstruktur.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="form_audit.php" class="btn-primary-custom">
+                            <i class="bi bi-play-circle"></i>
+                            Mulai Audit Sekarang
+                        </a>
+                        <a href="list_audit.php" class="btn-secondary-custom">
+                            <i class="bi bi-table"></i>
+                            Lihat Data Audit
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-animation">
                     <dotlottie-wc 
                         src="https://lottie.host/f2687609-4920-48b3-9c32-d9f2f45179b2/w6FhPjXJq0.lottie" 
                         class="lottie-animation" 
                         autoplay 
                         loop>
                     </dotlottie-wc>
-                </div>
-
-                <div class="hero-buttons">
-                    <a href="form_audit.php" class="btn-primary-custom">
-                        <i class="bi bi-play-circle"></i>
-                        Mulai Audit Sekarang
-                    </a>
-                    <a href="list_audit.php" class="btn-secondary-custom">
-                        <i class="bi bi-table"></i>
-                        Lihat Data Audit
-                    </a>
                 </div>
             </div>
         </div>
@@ -624,62 +691,64 @@
     <!-- About Section -->
     <section id="about" class="section">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h2 class="section-title text-start">Tentang Kami</h2>
-                    <p class="lead" style="color: #718096; line-height: 1.7;">
-                        Kami adalah <strong>Kelompok 4</strong> yang beranggotakan Putri, Keysha, Haikal, dan Rama. 
-                        Dengan semangat kolaborasi dan inovasi, kami mengembangkan sistem audit K3 digital 
-                        untuk membantu perusahaan dalam menerapkan manajemen keselamatan dan kesehatan kerja 
-                        yang efektif.
-                    </p>
-                    <p style="color: #718096; line-height: 1.7;">
-                        Sistem ini dirancang dengan antarmuka yang user-friendly dan fitur-fitur modern 
-                        untuk memudahkan proses audit, analisis risiko, dan pelacakan tindak lanjut.
-                    </p>
-                    <div class="mt-4">
-                        <a href="form_audit.php" class="btn-primary-custom">
-                            <i class="bi bi-rocket-takeoff"></i>
-                            Coba Sekarang
-                        </a>
+            <div class="about-content">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title text-start">Tentang Kami</h2>
+                        <p class="lead" style="color: #718096; line-height: 1.7; font-size: 1.2rem;">
+                            Kami adalah <strong>Kelompok 4</strong> yang beranggotakan Putri, Keysha, Haikal, dan Rama. 
+                            Dengan semangat kolaborasi dan inovasi, kami mengembangkan sistem audit K3 digital 
+                            untuk membantu perusahaan dalam menerapkan manajemen keselamatan dan kesehatan kerja 
+                            yang efektif.
+                        </p>
+                        <p style="color: #718096; line-height: 1.7; font-size: 1.1rem;">
+                            Sistem ini dirancang dengan antarmuka yang user-friendly dan fitur-fitur modern 
+                            untuk memudahkan proses audit, analisis risiko, dan pelacakan tindak lanjut.
+                        </p>
+                        <div class="mt-4">
+                            <a href="form_audit.php" class="btn-primary-custom">
+                                <i class="bi bi-rocket-takeoff"></i>
+                                Coba Sekarang
+                            </a>
+                        </div>
                     </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="row g-3 text-center">
-                        <div class="col-6">
-                            <div class="feature-card">
-                                <div class="feature-icon" style="background: linear-gradient(135deg, #a8e6cf 0%, #88c9a1 100%); width: 60px; height: 60px; font-size: 1.5rem;">
-                                    <i class="bi bi-person"></i>
+                    <div class="col-lg-6">
+                        <div class="row g-3 text-center">
+                            <div class="col-6">
+                                <div class="team-card">
+                                    <div class="feature-icon" style="background: linear-gradient(135deg, #a8e6cf 0%, #88c9a1 100%); width: 70px; height: 70px; font-size: 1.8rem;">
+                                        <i class="bi bi-person"></i>
+                                    </div>
+                                    <h5 style="color: #2e7d32; font-weight: 600;">Putri</h5>
+                                    <small style="color: #718096;">Frontend Developer</small>
                                 </div>
-                                <h5>Putri</h5>
-                                <small style="color: #718096;">Frontend Developer</small>
                             </div>
-                        </div>
-                        <div class="col-6">
-                            <div class="feature-card">
-                                <div class="feature-icon" style="background: linear-gradient(135deg, #ffd3b6 0%, #ffaaa5 100%); width: 60px; height: 60px; font-size: 1.5rem;">
-                                    <i class="bi bi-person"></i>
+                            <div class="col-6">
+                                <div class="team-card">
+                                    <div class="feature-icon" style="background: linear-gradient(135deg, #ffd3b6 0%, #ffaaa5 100%); width: 70px; height: 70px; font-size: 1.8rem;">
+                                        <i class="bi bi-person"></i>
+                                    </div>
+                                    <h5 style="color: #2e7d32; font-weight: 600;">Keysha</h5>
+                                    <small style="color: #718096;">UI/UX Designer</small>
                                 </div>
-                                <h5>Keysha</h5>
-                                <small style="color: #718096;">UI/UX Designer</small>
                             </div>
-                        </div>
-                        <div class="col-6">
-                            <div class="feature-card">
-                                <div class="feature-icon" style="background: linear-gradient(135deg, #b2dfdb 0%, #80cbc4 100%); width: 60px; height: 60px; font-size: 1.5rem;">
-                                    <i class="bi bi-person"></i>
+                            <div class="col-6">
+                                <div class="team-card">
+                                    <div class="feature-icon" style="background: linear-gradient(135deg, #b2dfdb 0%, #80cbc4 100%); width: 70px; height: 70px; font-size: 1.8rem;">
+                                        <i class="bi bi-person"></i>
+                                    </div>
+                                    <h5 style="color: #2e7d32; font-weight: 600;">Haikal</h5>
+                                    <small style="color: #718096;">Backend Developer</small>
                                 </div>
-                                <h5>Haikal</h5>
-                                <small style="color: #718096;">Backend Developer</small>
                             </div>
-                        </div>
-                        <div class="col-6">
-                            <div class="feature-card">
-                                <div class="feature-icon" style="background: linear-gradient(135deg, #88c9a1 0%, #a8e6cf 100%); width: 60px; height: 60px; font-size: 1.5rem;">
-                                    <i class="bi bi-person"></i>
+                            <div class="col-6">
+                                <div class="team-card">
+                                    <div class="feature-icon" style="background: linear-gradient(135deg, #88c9a1 0%, #a8e6cf 100%); width: 70px; height: 70px; font-size: 1.8rem;">
+                                        <i class="bi bi-person"></i>
+                                    </div>
+                                    <h5 style="color: #2e7d32; font-weight: 600;">Rama</h5>
+                                    <small style="color: #718096;">Project Manager</small>
                                 </div>
-                                <h5>Rama</h5>
-                                <small style="color: #718096;">Project Manager</small>
                             </div>
                         </div>
                     </div>
@@ -697,7 +766,7 @@
                         <i class="bi bi-shield-check me-2"></i>
                         Sistem Audit K3
                     </h5>
-                    <p style="color: #718096;">
+                    <p style="color: #718096; line-height: 1.6;">
                         Solusi digital terintegrasi untuk manajemen audit Keselamatan dan Kesehatan Kerja 
                         yang efisien dan modern.
                     </p>
@@ -781,7 +850,6 @@
                 
                 lottieElement.addEventListener('error', function() {
                     console.log('Lottie animation failed to load');
-                    // You could add a fallback image here
                 });
             }
         });
